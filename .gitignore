@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+.swiftpm/
+.netrc
+.zcode/
